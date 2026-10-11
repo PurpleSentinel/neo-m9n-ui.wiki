@@ -12,7 +12,7 @@ There are no pip packages to install: serial I/O uses only the Python standard l
 ## Fedora Workstation / Server
 
 ```bash
-sudo dnf install python3 python3-gobject gobject-introspection gtk4 libadwaita
+sudo dnf install python3 python3-gobject gobject-introspection gtk4 libadwaita libshumate
 git clone https://github.com/PurpleSentinel/neo-m9n-ui.git
 cd neo-m9n-ui
 python3 scripts/install-user.py
@@ -34,7 +34,8 @@ Each [release](https://github.com/PurpleSentinel/neo-m9n-ui/releases) has a whee
 
 ```bash
 python3 -m venv --system-site-packages ~/.venvs/m9n
-~/.venvs/m9n/bin/pip install --no-deps neo_m9n_cli-2.0.1-py3-none-any.whl
+~/.venvs/m9n/bin/pip uninstall -y neo-m9n-cli   # Only if you installed a 2.x wheel (old package name)
+~/.venvs/m9n/bin/pip install --no-deps neo_m9n_monitor-3.0.0-py3-none-any.whl
 ~/.venvs/m9n/bin/m9n
 ```
 

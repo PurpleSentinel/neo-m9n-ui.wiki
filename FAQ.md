@@ -1,5 +1,15 @@
 # FAQ
 
+**Does the app connect to the internet?**
+Not unless you ask it to. The only network use is the Map page's **Online** mode (OpenStreetMap), which you switch on after a notice explaining what is shared:
+- **Sent:** your IP address, and which map tiles you view (zoomed in, roughly where you are).
+- **Never sent:** coordinates, your track, receiver identifiers or evidence files.
+
+**Off** (the default) and **Offline** make no network requests at all. See [[Map Page#privacy]].
+
+**Can I have a map in a vehicle with no internet?**
+Yes: make an **offline map file** at home with `scripts/make-offline-map.sh <area>`, then choose it on the Map page and select **Offline**. You don't need to run a server or have an account. OpenStreetMap's own tile servers don't allow offline use, which is why the app makes the map from OSM's data instead. See [[Map Page#offline-map-files]].
+
 **Does the app change my receiver's configuration?**
 No. It only sends empty-payload UBX *poll* requests (MON-VER, NAV-PVT, NAV-SAT, NAV-STATUS, MON-RF). It never sends configuration, reset or flash commands. **Passive** mode sends nothing at all.
 

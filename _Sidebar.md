@@ -7,6 +7,7 @@
 **Using it**
 - [[Using the App]]
 - [[Vehicle Page]]
+- [[Map Page]]
 - [[Device Test Results]]
 - [[Troubleshooting]]
 - [[FAQ]]

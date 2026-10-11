@@ -18,6 +18,10 @@ Start with the **Host** page, then run a **120-second outdoor device test**. If 
 | Antenna OPEN / SHORT | Supervisor wiring, antenna type, or a real fault | Compare with the board schematic; passive antennas may not be supervised |
 | Jamming state 2–3 / spoofing 2–3 | Receiver indication | Move away from noise sources; verify position independently |
 | RF health WARN, "state 0" | Jamming monitor unknown/disabled on this receiver | Expected on many boards. Not a fault |
+| Map page says "Maps need libshumate" | The map widget isn't installed | `sudo dnf install libshumate`, then restart the app |
+| Offline isn't selectable | No offline map file chosen | Make one with `scripts/make-offline-map.sh <area>`, then Map storage → Offline map file → Choose… |
+| "Outside offline map" | You're beyond the file's region | Make a map for that area too (one file at a time) |
+| Online map stays blank | No internet, or a firewall blocks `tile.openstreetmap.org` | Check the connection, or use an offline map |
 | Disconnect banner | Unplug, flaky cable/hub, power dip | Check kernel logs, replug, start a new session |
 
 ## Collecting evidence for a bug report

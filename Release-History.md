@@ -1,5 +1,17 @@
 # Release History
 
+## [v3.0.0](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.0.0): 2026-10-11
+
+Maps. See [[Map Page]].
+
+- **Map** page (#45): your live position, accuracy circle and track, following you. Three modes:
+  - **Off** (default): a grid, no network.
+  - **Offline**: a local map file, no network.
+  - **Online**: OpenStreetMap, after a privacy notice. Tiles are fetched only for the visible area, cached under OSM's tile policy, and never used offline.
+- **Offline map files** (#46): `scripts/make-offline-map.sh` builds a region's map at home from OpenStreetMap data, using Podman and Planetiler. The app draws it with its own light and dark style.
+- **Privacy:** the app makes no network connections unless you switch the map to Online.
+- **Package renamed** from `neo-m9n-cli` to `neo-m9n-monitor` (#43).
+
 ## [v2.0.1](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v2.0.1): 2026-10-11
 
 Adds the **Vehicle** page (#40). See [[Vehicle Page]].
