@@ -1,6 +1,6 @@
 # Using the App
 
-The window has a **session setup sidebar** (**F9**) and six pages. A *session* reads from one source until:
+The window has a **session setup sidebar** (**F9**) and seven pages. A *session* reads from one source until:
 - you stop it
 - its duration ends
 - the receiver disconnects
@@ -18,6 +18,7 @@ Pages adapt to the space they get:
 | F5 | Start or stop the session |
 | Ctrl+T | Run a device test |
 | F9 | Show or hide session setup |
+| F11 | Fullscreen |
 | Ctrl+? | Keyboard shortcuts |
 | Ctrl+Q | Quit (asks first while a session runs) |
 
@@ -28,6 +29,7 @@ Pages adapt to the space they get:
 | **Dashboard** | Fix status (Valid Fix / No Fix / Stale Navigation / Waiting), active issues, position, altitude, accuracy, speed, course, DOP, GNSS UTC, sample and epoch age, firmware identity, stream counters. Copy coordinates or the whole snapshot as JSON. |
 | **Satellites** | Every NAV-SAT satellite: constellation, SV, C/N0, elevation, azimuth, used in solution, signal quality, health. Sortable by any column; sky plot with used satellites filled in. |
 | **Receiver** | MON-RF antenna status and power, jamming state, CW suppression, noise, AGC, POST. NAV-STATUS TTFF, uptime and spoofing indication. Freshness of every diagnostic message; unanswered and rejected polls. |
+| **Vehicle** | Speed gauge, course-over-ground compass, distance, average and max speed, moving time and an altitude profile, in large instruments for use on the move. See [[Vehicle Page]]. |
 | **Messages** | Receiver INF/TXT notices and parser errors, and the application log (with debug: RX/TX hex). Filter by level, search, copy, save. |
 | **Test** | Device test progress, then the report with every check. Save or copy the JSON. |
 | **Host** | Read-only host checks: selected port, access, `cdc_acm`, port owners, gpsd, ModemManager, USB serial devices, raw `lsusb` / `udevadm` / `fuser` / `systemctl` output. Save as JSON. Never opens the receiver's tty. |
@@ -42,7 +44,7 @@ Values the receiver hasn't provided read *unknown*; they're never guessed.
 
 | Setting | Notes |
 | --- | --- |
-| **Source** | USB receiver, Synthetic demo (with optional simulated fault) or Replay capture |
+| **Source** | USB receiver, Synthetic demo (with an optional simulated fault, or *Moving vehicle* to drive a loop) or Replay capture |
 | **Receiver** | *Automatic*, a discovered device (listed by its stable `/dev/serial/by-id/` name), or *Other path…* |
 | **Mode / Duration** | *Watch* (0 = until stopped) or *Device test* (seconds observed, default 60) |
 | **Baud rate** | Only matters for a USB-to-UART adapter; native USB needs none |

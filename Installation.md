@@ -34,7 +34,7 @@ Each [release](https://github.com/PurpleSentinel/neo-m9n-ui/releases) has a whee
 
 ```bash
 python3 -m venv --system-site-packages ~/.venvs/m9n
-~/.venvs/m9n/bin/pip install --no-deps neo_m9n_cli-2.0.0-py3-none-any.whl
+~/.venvs/m9n/bin/pip install --no-deps neo_m9n_cli-2.0.1-py3-none-any.whl
 ~/.venvs/m9n/bin/m9n
 ```
 

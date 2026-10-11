@@ -28,5 +28,8 @@ No. It only controls how often snapshots are taken and shown. Every incoming fra
 **Is it safe to run while gpsd is installed?**
 Yes. The Host page shows whether gpsd or ModemManager is active and whether anything holds the port. The app takes an exclusive lock on the tty, but it can't evict a process that already had the port open.
 
+**Can I use it as a speedometer or trip computer in a vehicle?**
+Yes. The [[Vehicle Page]] shows speed, heading, distance, average and maximum speed, moving time and altitude in large instruments, with fullscreen (F11), and it keeps the screen on. GNSS speed and distance are accurate to the receiver's fix quality. This is a diagnostic tool, not a certified instrument, so don't rely on it for legal speed limits.
+
 **Is there a Flatpak?**
 Not yet. It's tracked in [#31](https://github.com/PurpleSentinel/neo-m9n-ui/issues/31).

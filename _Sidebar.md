@@ -6,6 +6,7 @@
 
 **Using it**
 - [[Using the App]]
+- [[Vehicle Page]]
 - [[Device Test Results]]
 - [[Troubleshooting]]
 - [[FAQ]]

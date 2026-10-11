@@ -53,7 +53,7 @@ By default they go to `Documents/NEO-M9N` with timestamped names. **They contain
 
 ## No hardware? Try the demo
 
-Set **Source** to *Synthetic demo*. You can add a simulated fault: no fix, RF alarm, corrupt frames, frozen epochs or a silent receiver. Or set it to *Replay capture* and open a saved `.ubx` file. Demo and replay data are always labelled with a banner.
+Set **Source** to *Synthetic demo*. You can add a simulated fault (no fix, RF alarm, corrupt frames, frozen epochs or a silent receiver), or pick *Moving vehicle* to drive a loop and try the [[Vehicle Page]]. Or set it to *Replay capture* and open a saved `.ubx` file. Demo and replay data are always labelled with a banner.
 
 To exercise the real serial code path without a receiver, run:
 

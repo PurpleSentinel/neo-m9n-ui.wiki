@@ -1,5 +1,14 @@
 # Release History
 
+## [v2.0.1](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v2.0.1): 2026-10-11
+
+Adds the **Vehicle** page (#40). See [[Vehicle Page]].
+
+- Large, colourful instruments that scale from phone width to fullscreen: a speed gauge, a course-over-ground compass, an altitude profile, and distance / average speed / max speed / moving-time tiles.
+- km/h or mph, **Reset Trip**, **Fullscreen** (F11). The screen is kept awake while a session runs on the page.
+- Trip statistics are computed by the session core from every navigation epoch, using GNSS time. Snapshots and the JSONL log gain a `trip` object.
+- A *Moving vehicle* demo scenario.
+
 ## [v2.0.0](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v2.0.0): 2026-10-11
 
 The first release as the **NEO-M9N Monitor** desktop application. It replaces the 1.x command-line tool.
