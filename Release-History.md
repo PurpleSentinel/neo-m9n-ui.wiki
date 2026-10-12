@@ -1,5 +1,12 @@
 # Release History
 
+## [v3.1.2](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.2): 2026-10-12
+
+- **Export Track** (#55): save the trip's track as a GPX file from the Vehicle or Map page, or with Ctrl+E. See [[Vehicle Page]].
+  - **Contents:** height, GNSS time, speed and course, with a new segment after gaps.
+  - **Privacy:** written only where you choose and never sent anywhere.
+- **At phone width:** the Vehicle page hides its fullscreen button (F11 still works), and the Map page hides Export Track.
+
 ## [v3.1.1](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.1): 2026-10-12
 
 - **Night mode** (#61): a moon button on the Vehicle and Map pages switches the app between light and dark. See [[Using the App#appearance-and-night-mode]].
