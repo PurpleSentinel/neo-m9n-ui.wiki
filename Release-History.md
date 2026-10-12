@@ -1,5 +1,12 @@
 # Release History
 
+## [v3.1.3](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.3): 2026-10-13
+
+- **Clock check** (#59): the Host page's **System Clock** group, and a row on the Receiver page, show how far the computer's clock is from GNSS time, e.g. *in step (±0.2 s)* or *42 s fast*. Green under 0.5 s, amber up to 5 s, red beyond. See [[Troubleshooting]] for fixing it.
+  - **Read-only:** the app never changes the clock.
+- **Evidence:** `host_clock` in snapshots and JSONL, and an informational *Host clock* check in device test reports. See [[Device Test Results]].
+- **Demo:** follows the computer's clock, with new *clock fast* and *clock slow* faults.
+
 ## [v3.1.2](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.2): 2026-10-12
 
 - **Export Track** (#55): save the trip's track as a GPX file from the Vehicle or Map page, or with Ctrl+E. See [[Vehicle Page]].
