@@ -1,5 +1,11 @@
 # Release History
 
+## [v3.1.1](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.1): 2026-10-12
+
+- **Night mode** (#61): a moon button on the Vehicle and Map pages switches the app between light and dark. See [[Using the App#appearance-and-night-mode]].
+- **Main Menu → Appearance:** Follow System, Light, Dark, or **Automatic by Sun** (dark from civil dusk to dawn at the receiver's position).
+- **Map toolbar** fits at phone width while the Online indicator shows.
+
 ## [v3.1.0](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.0): 2026-10-12
 
 - **Sun** on the Dashboard (#60): sunrise, sunset, day length, civil twilight and the sun's elevation now, for the receiver's position.
