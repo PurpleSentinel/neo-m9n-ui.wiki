@@ -19,10 +19,11 @@ The **Vehicle** page (between Receiver and Messages) is built for reading at a g
 ## Controls
 
 - **km/h / mph**: switches every unit (km and m, or miles and feet). The choice is saved.
-- **Reset Trip**: starts distance, speeds, moving time and the altitude profile again. A new session also starts a new trip.
+- **Mark** (blue button, or the **M** key): records where you are as a numbered point, for example a parking spot, a hazard or a survey point. A toast confirms *Mark 3 saved* with **Undo**. It needs a valid fix; otherwise the button is disabled and says why. Marks appear as numbered pins on the map, where the **Marks** list lets you copy, show, delete or add a note to each. See [[Map Page#marks]].
+- **Reset Trip**: starts distance, speeds, moving time and the altitude profile again, and clears the track and marks. A new session also starts a new trip.
 - **Fullscreen** (or **F11**): fills the screen; press again (or F11) to leave.
 - **Export Track** (save button, or **Ctrl+E**): saves the trip's track as a **GPX** file for Google Earth, OsmAnd, QGIS, Strava and other mapping apps.
-  - **Contents:** every valid position since the trip started, with height, GNSS time, speed and course. A new segment starts after a gap of more than 10 s (a tunnel).
+  - **Contents:** every valid position since the trip started, with height, GNSS time, speed and course, plus your marks as waypoints. A new segment starts after a gap of more than 10 s (a tunnel).
   - **Privacy:** the file contains your route. It is saved only where you choose and never sent anywhere.
   - **After Stop:** it still works, until the next session starts.
 - **Night mode** (moon button): switches the app between light and dark with one tap. See [[Using the App#appearance-and-night-mode]].

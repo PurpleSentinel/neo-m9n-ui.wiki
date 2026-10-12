@@ -9,9 +9,20 @@ The **Map** page (between Vehicle and Messages) shows where you are and where yo
 - **Position marker:** an orange arrow pointing along your course when moving, a blue dot when stationary.
 - **Accuracy circle:** the receiver's own estimate of its horizontal accuracy (the ~2–5 m you see on the Dashboard).
 - **Track:** this trip's path, coloured by speed (green slow, red fast). **Reset Trip** on the Vehicle page, or starting a new session, clears it.
+- **Marks:** numbered magenta pins for the positions you marked. See [Marks](#marks) below.
 - **Follow mode:** the map keeps you centred. Pan it and it stops following; the **Re-centre** button (bottom right) brings it back.
 - **Honest states:** without a valid, current fix the marker dims and the page says **No Fix**, **Stale** or **Waiting**.
 - **Controls:** a scale bar, zoom buttons, **Export Track** (GPX; hidden at phone width, so use the Vehicle page or Ctrl+E; see [[Vehicle Page]]), **Night mode** (moon button; offline maps switch to their dark style) and **Fullscreen** (F11). The screen is kept on while a session runs on this page.
+
+## Marks
+
+**Mark** (the blue button floating over the map, the same button on the Vehicle page, or the **M** key) records where you are as a numbered point. One tap is enough on the move; a note can be added later.
+- **Recorded:** number, GNSS time, latitude, longitude, height and the accuracy estimate.
+- **Undo:** the *Mark 3 saved* toast has **Undo** for a mistaken tap.
+- **Marks list** (the bookmark button beside Mark): newest first, with **Copy coordinates**, **Show on map** (the map stops following until Re-centre), **Delete** (with Undo) and a **note** field. A deleted mark's number is never reused.
+- **No fix:** the button is disabled and its tooltip says *Needs a position fix*.
+- **Kept until** Reset Trip or the next session. After Stop they stay and are exported with the track as GPX waypoints (*Mark 1*, *Mark 2*…, the note as the description). With the JSONL log on, each change is recorded there too.
+- **Privacy:** marks stay in memory and in files you choose to write; nothing is sent.
 
 ## Map modes
 

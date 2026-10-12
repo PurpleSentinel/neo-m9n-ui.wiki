@@ -19,6 +19,7 @@ Pages adapt to the space they get:
 | Ctrl+T | Run a device test |
 | F9 | Show or hide session setup |
 | Ctrl+E | Export the track as GPX |
+| M | Mark the position (not while typing in a text field) |
 | F11 | Fullscreen |
 | Ctrl+? | Keyboard shortcuts |
 | Ctrl+Q | Quit (asks first while a session runs) |
