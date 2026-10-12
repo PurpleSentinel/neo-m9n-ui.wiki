@@ -21,6 +21,10 @@ The **Vehicle** page (between Receiver and Messages) is built for reading at a g
 - **km/h / mph**: switches every unit (km and m, or miles and feet). The choice is saved.
 - **Reset Trip**: starts distance, speeds, moving time and the altitude profile again. A new session also starts a new trip.
 - **Fullscreen** (or **F11**): fills the screen; press again (or F11) to leave.
+- **Export Track** (save button, or **Ctrl+E**): saves the trip's track as a **GPX** file for Google Earth, OsmAnd, QGIS, Strava and other mapping apps.
+  - **Contents:** every valid position since the trip started, with height, GNSS time, speed and course. A new segment starts after a gap of more than 10 s (a tunnel).
+  - **Privacy:** the file contains your route. It is saved only where you choose and never sent anywhere.
+  - **After Stop:** it still works, until the next session starts.
 - **Night mode** (moon button): switches the app between light and dark with one tap. See [[Using the App#appearance-and-night-mode]].
 - While a session runs and this page is showing, the app **keeps the screen from blanking**. It stops doing so when you switch page or stop the session.
 

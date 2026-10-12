@@ -11,7 +11,7 @@ The **Map** page (between Vehicle and Messages) shows where you are and where yo
 - **Track:** this trip's path, coloured by speed (green slow, red fast). **Reset Trip** on the Vehicle page, or starting a new session, clears it.
 - **Follow mode:** the map keeps you centred. Pan it and it stops following; the **Re-centre** button (bottom right) brings it back.
 - **Honest states:** without a valid, current fix the marker dims and the page says **No Fix**, **Stale** or **Waiting**.
-- **Controls:** a scale bar, zoom buttons, **Night mode** (moon button; offline maps switch to their dark style) and **Fullscreen** (F11). The screen is kept on while a session runs on this page.
+- **Controls:** a scale bar, zoom buttons, **Export Track** (GPX; hidden at phone width, so use the Vehicle page or Ctrl+E; see [[Vehicle Page]]), **Night mode** (moon button; offline maps switch to their dark style) and **Fullscreen** (F11). The screen is kept on while a session runs on this page.
 
 ## Map modes
 
