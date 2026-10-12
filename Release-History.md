@@ -1,5 +1,10 @@
 # Release History
 
+## [v3.0.1](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.0.1): 2026-10-12
+
+- `scripts/make-offline-map.sh` keeps its summary on screen (#52). It shows short progress steps, and Planetiler's full output goes to `~/.cache/neo-m9n/offline-map-build/planetiler.log`. A failed build shows the end of the log. `--verbose` shows everything. With no area, it says so.
+- User guide: **Reset Trip** is on the Vehicle page (#51).
+
 ## [v3.0.0](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.0.0): 2026-10-11
 
 Maps. See [[Map Page]].

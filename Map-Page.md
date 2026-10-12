@@ -33,7 +33,8 @@ The way to get a real map in a vehicle without internet. You make a file for you
    - **What it is:** a free converter (Planetiler) that turns OpenStreetMap's *data* for the area into a map file. It runs in a Podman container (included in Fedora Workstation; otherwise `sudo dnf install podman`). You don't need a server or an account.
    - **What it contacts:** before starting, it lists every site it will contact and asks you to confirm: the container registry and the data download sites (Geofabrik, osmdata.openstreetmap.de, Natural Earth, GitHub). They see your IP address and the area you chose.
    - **Size and time:** a county or small country takes minutes. Great Britain takes longer and needs several GB of free memory and 10–20 GB of free disk while building. The finished file is much smaller.
-   - **Options:** `--dry-run` shows the plan and downloads nothing. `--list` explains area names. `--keep-downloads` makes rebuilds faster.
+   - **Progress:** short steps on screen; Planetiler's full output goes to `~/.cache/neo-m9n/offline-map-build/planetiler.log`, and a failed build shows its end.
+   - **Options:** `--dry-run` shows the plan and downloads nothing. `--list` explains area names. `--keep-downloads` makes rebuilds faster. `--verbose` shows Planetiler's full output.
    - **Output:** the file goes to `Documents/NEO-M9N/maps/<area>.mbtiles`.
 2. **Choose it:** on the Map page, open **Map storage** (the disk button), then **Offline map file → Choose…**.
 3. **Use it:** select **Offline**. The page shows *Offline: <name>, data <date>*.
