@@ -22,6 +22,16 @@ Pages adapt to the space they get:
 | Ctrl+? | Keyboard shortcuts |
 | Ctrl+Q | Quit (asks first while a session runs) |
 
+## Appearance and night mode
+
+**Main Menu → Appearance** has four choices:
+- **Follow System** (default)
+- **Light**
+- **Dark**
+- **Automatic by Sun:** dark from civil dusk to civil dawn at the receiver's position. It checks once a minute using GNSS time, with a little hysteresis so it doesn't flicker at dusk.
+
+The moon button on the Vehicle and Map pages is a one-tap **night mode**: it switches between light and dark, and leaves *Automatic by Sun* if that was on. The choice is saved. Everything the app draws, including offline maps, follows the appearance. Online OpenStreetMap squares stay light.
+
 ## Pages
 
 | Page | What it shows |
