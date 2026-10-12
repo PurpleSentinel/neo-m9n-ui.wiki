@@ -22,6 +22,7 @@ A device test observes the receiver for a set time (60 s by default; 120 s outdo
 | RF health | Antenna supervisor and jamming alarms in recent MON-RF, and the NAV-STATUS spoofing indication; WARN if the monitor is unavailable or reports state 0 |
 | Receiver errors | Error messages the receiver sent during the session (FAIL if any) |
 | USB transport | Present on FAIL if the device disconnected or I/O failed mid-test |
+| Host clock | How far the computer's clock was from GNSS time (PASS under 0.5 s, else WARN). Informational: records how far to trust the evidence timestamps, and doesn't change the result |
 
 ## Reading a WARN or FAIL
 

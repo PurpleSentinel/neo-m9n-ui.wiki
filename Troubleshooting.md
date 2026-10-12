@@ -22,6 +22,7 @@ Start with the **Host** page, then run a **120-second outdoor device test**. If 
 | Offline isn't selectable | No offline map file chosen | Make one with `scripts/make-offline-map.sh <area>`, then Map storage → Offline map file → Choose… |
 | "Outside offline map" | You're beyond the file's region | Make a map for that area too (one file at a time) |
 | Online map stays blank | No internet, or a firewall blocks `tile.openstreetmap.org` | Check the connection, or use an offline map |
+| System Clock amber or red (Host page) | No time sync: offline vehicle PC, NTP off, flat RTC battery | Settings → System → Date & Time → *Automatic Date & Time*, or `sudo timedatectl set-ntp true`; check with `timedatectl` / `chronyc tracking`. Evidence timestamps from that session are off by the amount shown |
 | Disconnect banner | Unplug, flaky cable/hub, power dip | Check kernel logs, replug, start a new session |
 
 ## Collecting evidence for a bug report

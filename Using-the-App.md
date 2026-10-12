@@ -39,12 +39,12 @@ The moon button on the Vehicle and Map pages is a one-tap **night mode**: it swi
 | --- | --- |
 | **Dashboard** | Fix status (Valid Fix / No Fix / Stale Navigation / Waiting), active issues, position, altitude, accuracy, speed, course, DOP, GNSS UTC, sample and epoch age, **Sun** (sunrise, sunset, day length, civil twilight and sun elevation for the receiver's position, in the computer's time zone, calculated with no network), firmware identity, stream counters. Copy coordinates or the whole snapshot as JSON. |
 | **Satellites** | Every NAV-SAT satellite: constellation, SV, C/N0, elevation, azimuth, used in solution, signal quality, health. Sortable by any column; sky plot with used satellites filled in. |
-| **Receiver** | MON-RF antenna status and power, jamming state, CW suppression, noise, AGC, POST. NAV-STATUS TTFF, uptime and spoofing indication. Freshness of every diagnostic message; unanswered and rejected polls. |
+| **Receiver** | MON-RF antenna status and power, jamming state, CW suppression, noise, AGC, POST. NAV-STATUS TTFF, uptime and spoofing indication. Freshness of every diagnostic message; unanswered and rejected polls; the computer clock's offset from GNSS time. |
 | **Vehicle** | Speed gauge, course-over-ground compass, distance, average and max speed, moving time and an altitude profile, in large instruments for use on the move. See [[Vehicle Page]]. |
 | **Map** | Live position (an arrow when moving), accuracy circle and the trip's track, following you. Off (grid, default), Offline (a local map file, no internet) or Online (OpenStreetMap, opt-in). See [[Map Page]]. |
 | **Messages** | Receiver INF/TXT notices and parser errors, and the application log (with debug: RX/TX hex). Filter by level, search, copy, save. |
 | **Test** | Device test progress, then the report with every check. Save or copy the JSON. |
-| **Host** | Read-only host checks: selected port, access, `cdc_acm`, port owners, gpsd, ModemManager, USB serial devices, raw `lsusb` / `udevadm` / `fuser` / `systemctl` output. Save as JSON. Never opens the receiver's tty. |
+| **Host** | Read-only host checks: selected port, access, `cdc_acm`, port owners, gpsd, ModemManager, USB serial devices, raw `lsusb` / `udevadm` / `fuser` / `systemctl` output. **System Clock:** how far the computer's clock is from GNSS time during a session (*in step (±0.2 s)*, *1.3 s fast*, *42 s slow*; green under 0.5 s, amber up to 5 s, red beyond), so you know how far to trust log timestamps. Save as JSON. Never opens the receiver's tty and never changes the clock. |
 
 ![Satellites page](https://raw.githubusercontent.com/PurpleSentinel/neo-m9n-ui/main/docs/screenshots/satellites.png)
 
