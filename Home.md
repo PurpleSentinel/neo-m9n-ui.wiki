@@ -18,7 +18,7 @@ It gives explicit evidence for:
 - **No pip runtime dependencies**, no cloud services, no gpsd, no u-center.
 - **Private by default:** no network connections unless you switch the Map page to Online, after a privacy notice. Offline maps work with no internet at all.
 - **Read-only:** the receiver only ever gets empty-payload UBX diagnostic polls, and **Passive** mode sends nothing at all. The app never changes GNSS configuration, resets the receiver or writes flash.
-- **Live pages:** Dashboard, Satellites (sortable table and sky plot), Receiver (RF/antenna/jamming/spoofing), **Vehicle** (speed gauge, compass, trip and altitude for use on the move), **Map** (live position and track; grid, offline map file or opt-in online map), Messages, Test and Host.
+- **Live pages:** Dashboard (including sunrise and sunset), Satellites (sortable table and sky plot), Receiver (RF/antenna/jamming/spoofing), **Vehicle** (speed gauge, compass, trip and altitude for use on the move), **Map** (live position and track; grid, offline map file or opt-in online map), Messages, Test and Host.
 - **Device test:** a timed PASS / WARN / FAIL / INTERRUPTED assessment with a JSON report.
 - **Evidence files:** an exact raw UBX capture, a JSONL snapshot log, the application log and the test report.
 - **Clean exit:** every way a session ends releases the tty and completes the evidence files.

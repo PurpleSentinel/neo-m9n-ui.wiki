@@ -26,7 +26,7 @@ Pages adapt to the space they get:
 
 | Page | What it shows |
 | --- | --- |
-| **Dashboard** | Fix status (Valid Fix / No Fix / Stale Navigation / Waiting), active issues, position, altitude, accuracy, speed, course, DOP, GNSS UTC, sample and epoch age, firmware identity, stream counters. Copy coordinates or the whole snapshot as JSON. |
+| **Dashboard** | Fix status (Valid Fix / No Fix / Stale Navigation / Waiting), active issues, position, altitude, accuracy, speed, course, DOP, GNSS UTC, sample and epoch age, **Sun** (sunrise, sunset, day length, civil twilight and sun elevation for the receiver's position, in the computer's time zone, calculated with no network), firmware identity, stream counters. Copy coordinates or the whole snapshot as JSON. |
 | **Satellites** | Every NAV-SAT satellite: constellation, SV, C/N0, elevation, azimuth, used in solution, signal quality, health. Sortable by any column; sky plot with used satellites filled in. |
 | **Receiver** | MON-RF antenna status and power, jamming state, CW suppression, noise, AGC, POST. NAV-STATUS TTFF, uptime and spoofing indication. Freshness of every diagnostic message; unanswered and rejected polls. |
 | **Vehicle** | Speed gauge, course-over-ground compass, distance, average and max speed, moving time and an altitude profile, in large instruments for use on the move. See [[Vehicle Page]]. |

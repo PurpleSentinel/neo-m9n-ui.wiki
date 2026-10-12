@@ -1,5 +1,12 @@
 # Release History
 
+## [v3.1.0](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.0): 2026-10-12
+
+- **Sun** on the Dashboard (#60): sunrise, sunset, day length, civil twilight and the sun's elevation now, for the receiver's position.
+  - **Time zone and date:** times are in the computer's time zone and use the GNSS date.
+  - **Polar regions:** polar day and night are explained.
+  - **No network:** they are calculated in the app.
+
 ## [v3.0.1](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.0.1): 2026-10-12
 
 - `scripts/make-offline-map.sh` keeps its summary on screen (#52). It shows short progress steps, and Planetiler's full output goes to `~/.cache/neo-m9n/offline-map-build/planetiler.log`. A failed build shows the end of the log. `--verbose` shows everything. With no area, it says so.
