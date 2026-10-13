@@ -1,5 +1,11 @@
 # Release History
 
+## [v3.1.5](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.5): 2026-10-13
+
+- **Coordinate formats** (#58): show positions in decimal degrees, degrees and minutes, degrees-minutes-seconds, **British National Grid** (Great Britain and the Isle of Man, approximate ±5 m) or **UTM**. Choose from **Main Menu → Coordinate Format** or the ⋮ button on the Dashboard's Position group. See [[Using the App#coordinate-format]].
+  - **Where:** the Dashboard and the Marks list. Copy coordinates copies the text as shown.
+  - **Unchanged:** logs, JSONL, reports and GPX keep decimal WGS 84.
+
 ## [v3.1.4](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.4): 2026-10-13
 
 - **Mark position** (#56): the **Mark** button (Vehicle page and over the Map) or the **M** key records where you are as a numbered point, with **Undo**. See [[Map Page#marks]].
