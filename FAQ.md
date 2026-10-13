@@ -41,5 +41,8 @@ Yes. The Host page shows whether gpsd or ModemManager is active and whether anyt
 **Can I use it as a speedometer or trip computer in a vehicle?**
 Yes. The [[Vehicle Page]] shows speed, heading, distance, average and maximum speed, moving time and altitude in large instruments, with fullscreen (F11), and it keeps the screen on. GNSS speed and distance are accurate to the receiver's fix quality. This is a diagnostic tool, not a certified instrument, so don't rely on it for legal speed limits.
 
+**Can it show an Ordnance Survey grid reference, or UTM?**
+Yes. Choose **Main Menu → Coordinate Format**. *British National Grid* gives a 10-figure reference (and a 6-figure short form) for Great Britain and the Isle of Man, accurate to about 5 m: fine for finding a place, but not survey grade. Degrees and minutes, degrees-minutes-seconds and UTM are there too. Logs and GPX exports always stay in decimal WGS 84. See [[Using the App#coordinate-format]].
+
 **Is there a Flatpak?**
 Not yet. It's tracked in [#31](https://github.com/PurpleSentinel/neo-m9n-ui/issues/31).

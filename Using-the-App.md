@@ -34,11 +34,25 @@ Pages adapt to the space they get:
 
 The moon button on the Vehicle and Map pages is a one-tap **night mode**: it switches between light and dark, and leaves *Automatic by Sun* if that was on. The choice is saved. Everything the app draws, including offline maps, follows the appearance. Online OpenStreetMap squares stay light.
 
+## Coordinate format
+
+**Main Menu → Coordinate Format**, or the **⋮** button on the Dashboard's Position group (which shows an example of each), chooses how positions are shown:
+
+| Format | Example |
+| --- | --- |
+| **Decimal Degrees** (default) | 54.1667070° N, 4.4503420° W |
+| **Degrees and Minutes** | 54° 10.002′ N, 4° 27.021′ W |
+| **Degrees, Minutes, Seconds** | 54° 10′ 00.1″ N, 4° 27′ 01.2″ W |
+| **British National Grid** | SC 40131 77319, short form SC 401 773 |
+| **UTM** | 30U 405314 6003041 |
+
+It applies to the Dashboard and the Marks list, and **Copy coordinates** copies the text as shown. The British National Grid covers Great Britain and the Isle of Man and is **approximate (±5 m)**. UTM includes the Norway and Svalbard zones. Logs, JSONL, reports and GPX files always keep decimal WGS 84. The choice is saved.
+
 ## Pages
 
 | Page | What it shows |
 | --- | --- |
-| **Dashboard** | Fix status (Valid Fix / No Fix / Stale Navigation / Waiting), active issues, position, altitude, accuracy, speed, course, DOP, GNSS UTC, sample and epoch age, **Sun** (sunrise, sunset, day length, civil twilight and sun elevation for the receiver's position, in the computer's time zone, calculated with no network), firmware identity, stream counters. Copy coordinates or the whole snapshot as JSON. |
+| **Dashboard** | Fix status (Valid Fix / No Fix / Stale Navigation / Waiting), active issues, position, altitude, accuracy, speed, course, DOP, GNSS UTC, sample and epoch age, **Sun** (sunrise, sunset, day length, civil twilight and sun elevation for the receiver's position, in the computer's time zone, calculated with no network), firmware identity, stream counters. Positions in your [coordinate format](#coordinate-format). Copy coordinates or the whole snapshot as JSON. |
 | **Satellites** | Every NAV-SAT satellite: constellation, SV, C/N0, elevation, azimuth, used in solution, signal quality, health. Sortable by any column; sky plot with used satellites filled in. |
 | **Receiver** | MON-RF antenna status and power, jamming state, CW suppression, noise, AGC, POST. NAV-STATUS TTFF, uptime and spoofing indication. Freshness of every diagnostic message; unanswered and rejected polls; the computer clock's offset from GNSS time. |
 | **Vehicle** | Speed gauge, course-over-ground compass, distance, average and max speed, moving time and an altitude profile, in large instruments for use on the move. See [[Vehicle Page]]. |
