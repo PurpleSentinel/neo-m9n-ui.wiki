@@ -1,5 +1,13 @@
 # Release History
 
+## [v3.1.4](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.4): 2026-10-13
+
+- **Mark position** (#56): the **Mark** button (Vehicle page and over the Map) or the **M** key records where you are as a numbered point, with **Undo**. See [[Map Page#marks]].
+  - **Map:** numbered pins, and a **Marks** list to copy, show, delete or add a note to each mark.
+  - **Export:** GPX waypoints with the track, and `mark` records in the JSONL log.
+  - **Clearing:** Reset Trip or a new session.
+- **Vehicle page at phone width:** narrower margins and unit buttons make room for Mark.
+
 ## [v3.1.3](https://github.com/PurpleSentinel/neo-m9n-ui/releases/tag/v3.1.3): 2026-10-13
 
 - **Clock check** (#59): the Host page's **System Clock** group, and a row on the Receiver page, show how far the computer's clock is from GNSS time, e.g. *in step (±0.2 s)* or *42 s fast*. Green under 0.5 s, amber up to 5 s, red beyond. See [[Troubleshooting]] for fixing it.
